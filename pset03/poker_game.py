@@ -41,3 +41,19 @@
 #
 # Enter the number of players(2-10): bye
 # ----------------------------------------------------------------------
+from cards import Card
+print("""Instructions""")
+play_again = True
+while True:
+    try:
+        players = input("How many players would you like to play poker?: ").strip().lower()
+        if players == "exit":
+            play_again = False
+        players = int(players)
+    except ValueError: 
+        print("Must be a valid number of players")
+    else:
+        if players < 2 or players > 10:
+            print("Number of players must be between 2 and 10")
+        else:
+            break
