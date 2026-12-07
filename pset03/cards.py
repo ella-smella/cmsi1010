@@ -2,6 +2,7 @@ from dataclasses import dataclass
 from random import shuffle
 from collections import Counter
 
+
 @dataclass(frozen=True)
 class Card:
     suit: str
@@ -34,26 +35,27 @@ def deal_one_five_card_hand():
     deck = shuffled_deck()
     return set(deck[:5])
 
+
 def deal(number_of_hands, cards_per_hand):
-    deck = shuffled_deck()
-    hands = []
     if not isinstance(number_of_hands, int) or not isinstance(cards_per_hand, int):
         raise TypeError("number of hands and number of cards must be an integer")
-    
+
     if number_of_hands <= 0 or cards_per_hand <= 0:
         raise ValueError("number of hands and number of cards must be positive")
 
     if number_of_hands * cards_per_hand > 52:
         raise ValueError("required amount of cards exceeds the number of cards in a standard deck")
-
+    deck = shuffled_deck()
+    hands = []
     hand_start = 0
     hand_end = cards_per_hand
-    for i in range(1, number_of_hands + 1):
+    for _ in range(1, number_of_hands + 1):
         hands.append(set(deck[hand_start:hand_end]))
         hand_start = hand_end
         hand_end += cards_per_hand 
 
     return hands
+
 
 def poker_classification(hand):
     if not isinstance(hand, set):
@@ -96,3 +98,6 @@ def poker_classification(hand):
         return "One Pair"
 
     return "High Card"
+
+def print_hand(hand):
+    return " ".join(str(card) for card in hand)
