@@ -1,5 +1,4 @@
 from cards import deal, poker_classification, print_hand
-import random
 
 
 print("""Welcome to poker! You choose how many players will get to play!
@@ -8,9 +7,9 @@ Play as many times as you want! To stop playing, type "exit" or "bye"!""")
 
 
 while True:
-    response = input("How many players would you like to play poker?: ").strip().lower()
+    response = input("How many players would you like to play poker? (2-10): ").strip().lower()
 
-    if response == "exit" or response == "quit":
+    if response == "exit" or response == "bye":
         break
 
     #Assisted with Claude for the try except
@@ -27,6 +26,6 @@ while True:
     hands = deal(players, 5)
 
     for hand in hands:
-        print(print_hand(hand) + " is a " + poker_classification(hand))
+        print(f"{print_hand(hand)} is a {poker_classification(hand)}")
 
-    print("Would you like to play again?\n")
+    print()
