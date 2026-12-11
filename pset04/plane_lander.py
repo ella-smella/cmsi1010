@@ -76,7 +76,6 @@ class Plane:
     state: str = "flying"
     speed: int = MAX_PLANE_SPEED
     rotation: int = 0
-    color: tuple = (100, 100, 100)
 
     def draw(self):
         image = CRASHED_IMG if self.state == "crashed" else PLANE_IMG
@@ -140,7 +139,6 @@ class Plane:
             self.y += self.speed * 0.1
             if self.y >= GROUND_LEVEL:
                 self.state = "crashed"
-                self.color = (255, 0, 0)  # red for crashed
                 self.speed = 0
                 self.y = GROUND_LEVEL
         elif self.state == "landing":
