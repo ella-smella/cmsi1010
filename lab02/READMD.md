@@ -1,4 +1,7 @@
-# Lab 02: Command Center
+In this lab, we learned how to use commands to arrange files and folders
 
-in this lab, we arranged many files and folders. See the `world` folder
-and its subfolders for the many files and folders we arranged. :3
+We learned about basic commands, files and folders, navigating the file system, creating folders, 
+moving folders, creating files, moving files, deleting files, editing files, the `Python REPL`
+
+Challenges Included:
+1, 3, 4
