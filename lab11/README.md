@@ -8,3 +8,6 @@ The code contains:
     A method to deal _x_ amount of cards per _y_ amount of hands
 
 We learned how to set up Dataclasses, Unit Testing, Immutable Objects, Input Validation, and List comprehensions
+
+Challenges Included:
+3

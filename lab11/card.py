@@ -43,7 +43,7 @@ def deal(number_of_hands, cards_per_hand):
 
     hand_start = 0
     hand_end = cards_per_hand
-    for i in range(1, number_of_hands + 1):
+    for _ in range(1, number_of_hands + 1):
         hands.append(set(deck[hand_start:hand_end]))
         hand_start = hand_end
         hand_end += cards_per_hand 
