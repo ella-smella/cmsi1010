@@ -41,7 +41,9 @@ ufos = [
     UFO(x=0, y=50, speed=2, color=(128, 128, 30)),
     UFO(x=200, y=100, width=80, height=20, color=(30, 128, 30)),
     UFO(x=400, y=150, width=120, speed=2, color=(128, 30, 128)),
-    UFO(x=600, y=200, speed=3, color=(30, 128, 128))]
+    UFO(x=600, y=200, speed=3, color=(30, 128, 128)),
+    UFO(x=800, y=300, width=200, speed=4, color=(90, 100, 200))
+    ]
 
 def draw_scene():
     screen.fill(SKY_COLOR)
