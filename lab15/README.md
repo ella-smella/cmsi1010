@@ -8,3 +8,6 @@ In this lab, we wrote pygame code that shadows the famous K'tah game, which is a
         A scarecrow option
 
 We learned interactive gameplay, keyboard events, inheritance, collision detection, and custom events
+
+Challenges Included:
+1, 2, 5
