@@ -15,6 +15,7 @@ try:
     if number_of_disks < 1 or number_of_disks > 20:
         raise ValueError(
             "The argument must be between 1 and 20, inclusive")
+    print(f"Minimum number of moves: {2 ** number_of_disks - 1}")
     move(number_of_disks, "A", "B", "C")
 except ValueError as e:
     print(f"Error: {e}")

@@ -7,3 +7,6 @@ In this lab, we wrote a program that simulates the tower of hanoi legend work:
     no cylinder can be planced on a smaller cylinder 
 
 we learning multi-way recursion, command line arguments, exceptions, raising and catching exceptions 
+
+Challenges Included: 
+2
