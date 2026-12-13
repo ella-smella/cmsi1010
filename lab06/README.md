@@ -5,3 +5,6 @@ In this lab, we created a carmen sandiego game:
     if the user guesses correctly, carmen sandiego goes to a new random country and the game repeats
 
 we learned about comments, multi-file programs, third-party libraries, match statements
+
+Challenges Included:
+1, 2, 3, 4
