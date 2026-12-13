@@ -32,6 +32,28 @@ def markets_with_you_tube_west_of_100():
 def market_counts_by_state():
     return dict(Counter(m['State'] for m in markets))
 
+def cities_with_multiple_markets():
+    counts = Counter(
+        (m['city'], m['State']) for m in markets if m['city'].strip() != ''
+    )
+    return {place: n for place, n in counts.items() if n > 1}
+
+
+def state_with_most_markets():
+    return max(market_counts_by_state().items(), key=lambda item: item[1])
+
+
+def average_markets_per_state():
+    counts = market_counts_by_state()
+    return sum(counts.values()) / len(counts)
+
+
+def state_with_highest_snap_percentage():
+    totals = Counter(m['State'] for m in markets)
+    snap = Counter(m['State'] for m in markets if m['SNAP'] == 'Y')
+    percentages = {state: 100 * snap[state] / totals[state] for state in totals}
+    return max(percentages.items(), key=lambda item: item[1])
+
 
 def plot_market_histogram():
     state_counts = market_counts_by_state()
