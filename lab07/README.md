@@ -5,3 +5,6 @@ In this lab, we created code that can:
     see differences of various number of times interest is compounded 
 
 we learned how to format strings, arithmetic, `+=`, `+-`, `**`, algorithm design, and locales 
+
+Challenges Included:
+2
