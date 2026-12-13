@@ -33,6 +33,14 @@ def random_sentence():
             sentence.append(token)
     return " ".join(sentence) + "."
 
+def random_paragraph():
+    sentence_count = random.randint(3, 8)
 
-for _ in range(10):
-    print(random_sentence())
+    paragraph = []
+    for _ in range(sentence_count):
+        sentence = random_sentence()
+        paragraph.append(sentence)
+
+    return " ".join(paragraph)
+
+print(random_paragraph())
