@@ -4,3 +4,6 @@ In this lab, we wrote code that records a large list of people. The code does th
     Helps navigate those connections 
 
 We learned `==` vs `is`, reference values, variables vs objects, classes, and recusive structures
+
+Challenges Included:
+4, 5, 7, 8
